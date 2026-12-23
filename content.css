@@ -1,0 +1,167 @@
+/* Better Quick Find automatically follows the browser/OS appearance.
+   Light mode is used for daytime themes; dark mode for nighttime themes. */
+:root {
+  color-scheme: light dark;
+  --bqf-bg: #ffffff;
+  --bqf-text: #1c1b22;
+  --bqf-input-bg: #f9f9fb;
+  --bqf-border: #cfcfd8;
+  --bqf-button-bg: #f0f0f4;
+  --bqf-button-hover: #e0e0e6;
+  --bqf-muted: #5b5b66;
+  --bqf-count: #5b5b66;
+  --bqf-shadow: rgba(0, 0, 0, 0.22);
+  --bqf-all-bg: #ffe900;
+  --bqf-all-text: #15141a;
+  --bqf-current-bg: #9059ff;
+  --bqf-current-text: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bqf-bg: #2b2a33;
+    --bqf-text: #fbfbfe;
+    --bqf-input-bg: #1c1b22;
+    --bqf-border: #52525e;
+    --bqf-button-bg: #3a3943;
+    --bqf-button-hover: #4a4955;
+    --bqf-muted: #cfcfd8;
+    --bqf-count: #cfcfd8;
+    --bqf-shadow: rgba(0, 0, 0, 0.45);
+    --bqf-all-bg: #ffe900;
+    --bqf-all-text: #15141a;
+    --bqf-current-bg: #9059ff;
+    --bqf-current-text: #ffffff;
+  }
+}
+
+#better-find-bar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bqf-bg);
+  color: var(--bqf-text);
+  padding: 10px 14px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px var(--bqf-shadow);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  min-width: 420px;
+  max-width: 90vw;
+  border: 1px solid var(--bqf-border);
+}
+
+#better-find-bar.hidden {
+  display: none !important;
+}
+
+#better-find-input {
+  flex: 1;
+  min-width: 160px;
+  background: var(--bqf-input-bg);
+  border: 1px solid var(--bqf-border);
+  color: var(--bqf-text);
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+#better-find-input::placeholder {
+  color: var(--bqf-muted);
+  opacity: 0.8;
+}
+
+#better-find-input:focus {
+  border-color: #0a84ff;
+  box-shadow: 0 0 0 2px rgba(10, 132, 255, 0.25);
+}
+
+#better-find-bar button {
+  background: var(--bqf-button-bg);
+  border: 1px solid var(--bqf-border);
+  color: var(--bqf-text);
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+#better-find-bar button:hover {
+  background: var(--bqf-button-hover);
+}
+
+#better-find-bar button:active {
+  background: #0a84ff;
+  color: #ffffff;
+}
+
+#better-find-bar button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#better-find-count {
+  min-width: 70px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  color: var(--bqf-count);
+  font-size: 13px;
+}
+
+#better-find-options {
+  display: flex;
+  gap: 10px;
+  margin-left: 4px;
+  font-size: 12px;
+  color: var(--bqf-muted);
+}
+
+#better-find-options label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  user-select: none;
+}
+
+#better-find-options input[type="checkbox"] {
+  margin: 0;
+  accent-color: #0a84ff;
+}
+
+#better-find-close {
+  margin-left: 4px;
+  background: transparent !important;
+  border: none !important;
+  font-size: 18px;
+  width: 28px !important;
+  height: 28px !important;
+  color: var(--bqf-muted);
+}
+
+#better-find-close:hover {
+  color: var(--bqf-text);
+  background: var(--bqf-button-hover) !important;
+}
+
+/* Match highlights (CSS Custom Highlight API) */
+::highlight(bqf-all) {
+  background-color: var(--bqf-all-bg);
+  color: var(--bqf-all-text);
+}
+
+::highlight(bqf-current) {
+  background-color: var(--bqf-current-bg);
+  color: var(--bqf-current-text);
+}

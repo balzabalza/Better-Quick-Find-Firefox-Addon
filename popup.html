@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --text: #1c1b22;
+      --muted: #5b5b66;
+      --border: #ddd;
+      --kbd-bg: #f0f0f4;
+      --kbd-border: #cfcfd8;
+      --note-bg: #fff8e6;
+      --note-border: #f59e0b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #23222b;
+        --text: #fbfbfe;
+        --muted: #cfcfd8;
+        --border: #52525e;
+        --kbd-bg: #3a3943;
+        --kbd-border: #52525e;
+        --note-bg: #40351f;
+        --note-border: #f59e0b;
+      }
+    }
+    body {
+      width: 340px;
+      margin: 12px;
+      font-family: system-ui, sans-serif;
+      font-size: 13px;
+      color: var(--text);
+      background: var(--bg);
+    }
+    h1 {
+      font-size: 15px;
+      margin: 0 0 8px 0;
+    }
+    p { margin: 6px 0; line-height: 1.4; }
+    kbd {
+      background: var(--kbd-bg);
+      border: 1px solid var(--kbd-border);
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-size: 12px;
+      color: var(--text);
+    }
+    .note {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .important {
+      background: var(--note-bg);
+      border-left: 3px solid var(--note-border);
+      padding: 6px 8px;
+      margin: 8px 0;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Better Quick Find</h1>
+
+  <div class="important">
+    <span data-i18n="popupIntro"></span><br>
+    <span data-i18n="popupIntroSecond"></span>
+  </div>
+
+  <p>
+    <strong data-i18n="openManually"></strong><br>
+    <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> <span data-i18n="orToolbar"></span>
+  </p>
+
+  <p>
+    <strong data-i18n="insideBar"></strong><br>
+    <kbd>→</kbd>, <kbd>Tab</kbd> or <kbd>Enter</kbd> → <span data-i18n="nextMatch"></span><br>
+    <kbd>←</kbd>, <kbd>Shift</kbd>+<kbd>Tab</kbd> or <kbd>Shift</kbd>+<kbd>Enter</kbd> → <span data-i18n="previousMatch"></span><br>
+    <kbd>Esc</kbd> → <span data-i18n="close"></span>
+  </p>
+
+  <p class="note" data-i18n="popupNote"></p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

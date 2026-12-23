@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>Better Quick Find — Settings</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff; --text: #1c1b22; --muted: #5b5b66;
+      --border: #cfcfd8; --field: #ffffff; --button: #f0f0f4;
+      --focus: #0060df;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #23222b; --text: #fbfbfe; --muted: #cfcfd8;
+        --border: #52525e; --field: #2b2a33; --button: #3a3943;
+        --focus: #00ddff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      max-width: 760px; margin: 40px auto; padding: 0 24px;
+      font: 15px/1.5 system-ui, sans-serif; color: var(--text); background: var(--bg);
+    }
+    h1 { font-size: 24px; margin: 0 0 6px; }
+    .intro { color: var(--muted); margin: 0 0 28px; }
+    section { border: 1px solid var(--border); border-radius: 10px; padding: 22px; }
+    h2 { font-size: 18px; margin: 0 0 18px; }
+    label { display: block; font-weight: 600; margin: 16px 0 7px; }
+    select, textarea, button {
+      width: 100%; font: inherit; color: var(--text); background: var(--field);
+      border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px;
+    }
+    select { max-width: 100%; }
+    textarea { min-height: 190px; resize: vertical; line-height: 1.5; }
+    .help { color: var(--muted); font-size: 13px; margin: 8px 0 18px; }
+    button { width: auto; min-width: 150px; background: var(--button); font-weight: 650; cursor: pointer; }
+    button:hover { filter: brightness(.96); }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+    #save-status { display: inline-block; margin-left: 12px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 520px) { body { margin: 24px auto; padding: 0 14px; } section { padding: 16px; } #save-status { display:block; margin:10px 0 0; } }
+  </style>
+</head>
+<body>
+  <h1>Better Quick Find</h1>
+  <p class="intro" data-i18n="optionsIntro"></p>
+  <section>
+    <h2 data-i18n="siteFilterTitle"></h2>
+    <label for="site-mode" data-i18n="siteFilterModeLabel"></label>
+    <select id="site-mode">
+      <option value="blacklist" data-i18n="blacklistMode"></option>
+      <option value="whitelist" data-i18n="whitelistMode"></option>
+    </select>
+    <label for="site-domains" data-i18n="siteFilterDomainsLabel"></label>
+    <textarea id="site-domains" spellcheck="false" data-i18n-placeholder="siteFilterPlaceholder"></textarea>
+    <p class="help" data-i18n="siteFilterHelp"></p>
+    <button id="save-settings" type="button" data-i18n="saveSettings"></button>
+    <span id="save-status" role="status" aria-live="polite"></span>
+  </section>
+  <script src="options.js"></script>
+</body>
+</html>
