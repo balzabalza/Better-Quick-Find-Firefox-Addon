@@ -1,0 +1,101 @@
+{
+  "extensionName": {
+    "message": "Better Quick Find"
+  },
+  "extensionDescription": {
+    "message": "A better page search bar with visible Next/Previous arrows and a match counter."
+  },
+  "commandDescription": {
+    "message": "Open Better Quick Find or navigate between search matches."
+  },
+  "findPlaceholder": {
+    "message": "Find in page…"
+  },
+  "previousTitle": {
+    "message": "Previous (←, Shift+Tab or Shift+Enter)"
+  },
+  "nextTitle": {
+    "message": "Next (→, Tab or Enter)"
+  },
+  "closeTitle": {
+    "message": "Close (Esc)"
+  },
+  "caseLabel": {
+    "message": "Case"
+  },
+  "wholeWordLabel": {
+    "message": "Whole word"
+  },
+  "zeroCount": {
+    "message": "0 of 0"
+  },
+  "matchCount": {
+    "message": "$1 of $2"
+  },
+  "error": {
+    "message": "Error"
+  },
+  "popupIntro": {
+    "message": "Native Quick Find / type-ahead is overridden."
+  },
+  "popupIntroSecond": {
+    "message": "Start typing on any page → this bar opens instead."
+  },
+  "openManually": {
+    "message": "Open manually:"
+  },
+  "orToolbar": {
+    "message": "or toolbar button"
+  },
+  "insideBar": {
+    "message": "Inside the bar:"
+  },
+  "nextMatch": {
+    "message": "next match"
+  },
+  "previousMatch": {
+    "message": "previous"
+  },
+  "close": {
+    "message": "close"
+  },
+  "popupNote": {
+    "message": "The extension intercepts typing on the page (when you’re not in a text field) and also the / and ' shortcuts that normally open native Quick Find."
+  },
+  "siteFilterTitle": {
+    "message": "Website activation"
+  },
+  "siteFilterModeLabel": {
+    "message": "Website mode"
+  },
+  "blacklistMode": {
+    "message": "Blacklist — run on all websites except these"
+  },
+  "whitelistMode": {
+    "message": "Whitelist — run only on these websites"
+  },
+  "siteFilterDomainsLabel": {
+    "message": "Websites (one domain per line)"
+  },
+  "siteFilterPlaceholder": {
+    "message": "example.com\nnews.example.org"
+  },
+  "siteFilterHelp": {
+    "message": "Enter domains or full URLs. Subdomains are included automatically. Changes are saved on this device."
+  },
+  "saveSettings": {
+    "message": "Save settings"
+  },
+  "settingsSaved": {
+    "message": "Settings saved"
+  },
+  "settingsError": {
+    "message": "Could not save settings"
+  },
+  "excludedNotice": {
+    "message": "Better Quick Find is disabled on this website by your website settings."
+  },
+  "optionsIntro": {
+    "message": "Configure which websites can use Better Quick Find."
+  }
+}

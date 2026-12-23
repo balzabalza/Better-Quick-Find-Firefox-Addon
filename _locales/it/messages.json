@@ -1,0 +1,101 @@
+{
+  "extensionName": {
+    "message": "Better Quick Find"
+  },
+  "extensionDescription": {
+    "message": "Una barra di ricerca nelle pagine con frecce Avanti/Indietro e contatore dei risultati."
+  },
+  "commandDescription": {
+    "message": "Apri Better Quick Find o naviga tra i risultati della ricerca."
+  },
+  "findPlaceholder": {
+    "message": "Cerca nella pagina…"
+  },
+  "previousTitle": {
+    "message": "Precedente (←, Maiusc+Tab o Maiusc+Invio)"
+  },
+  "nextTitle": {
+    "message": "Successivo (→, Tab o Invio)"
+  },
+  "closeTitle": {
+    "message": "Chiudi (Esc)"
+  },
+  "caseLabel": {
+    "message": "Maiuscole"
+  },
+  "wholeWordLabel": {
+    "message": "Parola intera"
+  },
+  "zeroCount": {
+    "message": "0 di 0"
+  },
+  "matchCount": {
+    "message": "$1 di $2"
+  },
+  "error": {
+    "message": "Errore"
+  },
+  "popupIntro": {
+    "message": "La ricerca rapida nativa di Firefox è sostituita."
+  },
+  "popupIntroSecond": {
+    "message": "Inizia a digitare in una pagina → si apre questa barra."
+  },
+  "openManually": {
+    "message": "Apri manualmente:"
+  },
+  "orToolbar": {
+    "message": "oppure dal pulsante della barra degli strumenti"
+  },
+  "insideBar": {
+    "message": "Nella barra:"
+  },
+  "nextMatch": {
+    "message": "risultato successivo"
+  },
+  "previousMatch": {
+    "message": "precedente"
+  },
+  "close": {
+    "message": "chiudi"
+  },
+  "popupNote": {
+    "message": "L’estensione intercetta la digitazione nella pagina (quando non sei in un campo di testo) e anche le scorciatoie / e ' che normalmente aprono la ricerca rapida nativa."
+  },
+  "siteFilterTitle": {
+    "message": "Attivazione sui siti web"
+  },
+  "siteFilterModeLabel": {
+    "message": "Modalità siti web"
+  },
+  "blacklistMode": {
+    "message": "Lista nera — attivo su tutti i siti tranne quelli indicati"
+  },
+  "whitelistMode": {
+    "message": "Lista consentita — attivo solo sui siti indicati"
+  },
+  "siteFilterDomainsLabel": {
+    "message": "Siti web (un dominio per riga)"
+  },
+  "siteFilterPlaceholder": {
+    "message": "example.com\nnews.example.org"
+  },
+  "siteFilterHelp": {
+    "message": "Inserisci domini o URL completi. Anche i sottodomini vengono inclusi automaticamente. Le modifiche vengono salvate su questo dispositivo."
+  },
+  "saveSettings": {
+    "message": "Salva impostazioni"
+  },
+  "settingsSaved": {
+    "message": "Impostazioni salvate"
+  },
+  "settingsError": {
+    "message": "Impossibile salvare le impostazioni"
+  },
+  "excludedNotice": {
+    "message": "Better Quick Find è disattivato su questo sito in base alle impostazioni."
+  },
+  "optionsIntro": {
+    "message": "Configura i siti web sui quali è possibile utilizzare Better Quick Find."
+  }
+}

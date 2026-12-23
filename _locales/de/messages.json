@@ -1,0 +1,101 @@
+{
+  "extensionName": {
+    "message": "Better Quick Find"
+  },
+  "extensionDescription": {
+    "message": "Eine bessere Seitensuche mit Weiter-/Zurück-Pfeilen und Trefferzähler."
+  },
+  "commandDescription": {
+    "message": "Better Quick Find öffnen oder zwischen Suchtreffern wechseln."
+  },
+  "findPlaceholder": {
+    "message": "Auf dieser Seite suchen…"
+  },
+  "previousTitle": {
+    "message": "Vorheriger Treffer (←, Umschalt+Tab oder Umschalt+Enter)"
+  },
+  "nextTitle": {
+    "message": "Nächster Treffer (→, Tab oder Enter)"
+  },
+  "closeTitle": {
+    "message": "Schließen (Esc)"
+  },
+  "caseLabel": {
+    "message": "Groß-/Kleinschreibung"
+  },
+  "wholeWordLabel": {
+    "message": "Ganzes Wort"
+  },
+  "zeroCount": {
+    "message": "0 von 0"
+  },
+  "matchCount": {
+    "message": "$1 von $2"
+  },
+  "error": {
+    "message": "Fehler"
+  },
+  "popupIntro": {
+    "message": "Die native Firefox-Schnellsuche wird ersetzt."
+  },
+  "popupIntroSecond": {
+    "message": "Einfach auf einer Seite tippen → diese Leiste wird geöffnet."
+  },
+  "openManually": {
+    "message": "Manuell öffnen:"
+  },
+  "orToolbar": {
+    "message": "oder über die Symbolleistenschaltfläche"
+  },
+  "insideBar": {
+    "message": "In der Suchleiste:"
+  },
+  "nextMatch": {
+    "message": "nächster Treffer"
+  },
+  "previousMatch": {
+    "message": "vorheriger Treffer"
+  },
+  "close": {
+    "message": "schließen"
+  },
+  "popupNote": {
+    "message": "Die Erweiterung fängt die Eingabe auf der Seite ab (außer in Textfeldern) sowie die Tastenkürzel / und ', die normalerweise die native Firefox-Schnellsuche öffnen."
+  },
+  "siteFilterTitle": {
+    "message": "Website-Aktivierung"
+  },
+  "siteFilterModeLabel": {
+    "message": "Website-Modus"
+  },
+  "blacklistMode": {
+    "message": "Sperrliste — auf allen Websites außer diesen aktiv"
+  },
+  "whitelistMode": {
+    "message": "Erlaubnisliste — nur auf diesen Websites aktiv"
+  },
+  "siteFilterDomainsLabel": {
+    "message": "Websites (eine Domain pro Zeile)"
+  },
+  "siteFilterPlaceholder": {
+    "message": "example.com\nnews.example.org"
+  },
+  "siteFilterHelp": {
+    "message": "Geben Sie Domains oder vollständige URLs ein. Unterdomains werden automatisch eingeschlossen. Änderungen werden auf diesem Gerät gespeichert."
+  },
+  "saveSettings": {
+    "message": "Einstellungen speichern"
+  },
+  "settingsSaved": {
+    "message": "Einstellungen gespeichert"
+  },
+  "settingsError": {
+    "message": "Einstellungen konnten nicht gespeichert werden"
+  },
+  "excludedNotice": {
+    "message": "Better Quick Find ist aufgrund Ihrer Website-Einstellungen auf dieser Website deaktiviert."
+  },
+  "optionsIntro": {
+    "message": "Lege fest, auf welchen Websites Better Quick Find verwendet werden kann."
+  }
+}
