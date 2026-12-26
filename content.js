@@ -605,6 +605,11 @@
       return;
     }
 
+    // Let websites use number keys for their own shortcuts (for example,
+    // Duolingo's numbered word-matching exercises) while Quick Find is closed.
+    // Numbers remain searchable when the find bar is already open.
+    if (!isBarOpen && /^[1-9]$/.test(e.key)) return;
+
     // Only intercept printable characters after the editable-control guard above.
     // Space should remain a normal page key; it must not open or feed Quick Find.
     if (e.key.length !== 1 || e.key === " ") return;
